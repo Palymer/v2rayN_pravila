@@ -1,0 +1,12 @@
+[
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "0.0.0.0/0",
+      "::/0"
+    ],
+    "enabled": true,
+    "remarks": "Direct"
+  }
+]
+

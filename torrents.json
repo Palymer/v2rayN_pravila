@@ -1,0 +1,15 @@
+[
+  {
+    "outboundTag": "proxy",
+    "domain": [
+      "rutor.org",
+      "rutracker.org",
+      "rutracker.cc",
+      "static.rutracker.cc",
+      "annas-archive.org"
+    ],
+    "enabled": true,
+    "remarks": "Torrents"
+  }
+]
+
